@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/distribution/reference v0.6.0
 	github.com/gookit/color v1.6.3
-	github.com/jedib0t/go-pretty/v6 v6.9.2
+	github.com/jedib0t/go-pretty/v6 v6.9.4
 	github.com/jfrog/build-info-go v1.13.1-0.20260429070557-93b98034d295
 	github.com/jfrog/froggit-go v1.24.1
 	github.com/jfrog/gofrog v1.7.7
